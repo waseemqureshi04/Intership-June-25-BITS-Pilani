@@ -1,0 +1,9 @@
+Age,City,Amount,Order_Date,Gender,Salary
+25.0,Hyderabad,200,01-02-2023,Male,45000
+30.0,  mumbai,450,04-03-2023,Female,60000
+,Delhi ,1200,15-04-2023,Male,75000
+22.0,,100,22-03-2023,Female,52000
+30.0,Hyderabad,5000,10-02-2023,Female,60000
+,delhi,800,,Female,62000
+28.0,Mumbai,600,01-02-2023,Male,45000
+25.0, Hyderabad ,450,15-04-2023,Female,52000
